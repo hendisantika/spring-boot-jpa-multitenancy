@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -19,8 +19,8 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "playwright": "^1.65.1",
+    "eslint-config-next": "16.5.0",
+    "playwright": "^1.65.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   },

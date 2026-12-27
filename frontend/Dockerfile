@@ -5,7 +5,7 @@
 # server only ever pulls it. To build it by hand:
 #
 #   docker build -t multitenancy-frontend frontend/
-FROM oven/bun:1.4.5 AS deps
+FROM oven/bun:1.5.0 AS deps
 
 WORKDIR /app
 
@@ -14,7 +14,7 @@ COPY package.json bun.lock ./
 RUN bun install --frozen-lockfile
 
 
-FROM oven/bun:1.4.5 AS build
+FROM oven/bun:1.5.0 AS build
 
 WORKDIR /app
 
